@@ -1,0 +1,153 @@
+.panel {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+/* ── Rep header ── */
+.repHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 24px;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+}
+
+.repAvatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 500;
+  background: var(--bg-raised);
+  color: var(--text);
+  flex-shrink: 0;
+  letter-spacing: -0.02em;
+}
+
+.repInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.repName {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.repMeta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.chamberBadge {
+  font-size: 11px;
+  background: var(--accent-dim);
+  color: var(--accent);
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.districtLabel {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.partyTag {
+  font-size: 11px;
+  border: 1px solid;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+.profileLink {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 18px;
+  padding: 4px;
+  border-radius: 6px;
+  transition: color 0.15s;
+  flex-shrink: 0;
+}
+
+.profileLink:hover {
+  color: var(--accent);
+}
+
+/* ── Bills section ── */
+.billsSection {
+  padding: 0;
+}
+
+.sectionLabel {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-dim);
+  font-weight: 500;
+  padding: 16px 24px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.billCount {
+  background: var(--bg-raised);
+  color: var(--text-muted);
+  font-size: 11px;
+  padding: 2px 7px;
+  border-radius: 10px;
+  font-weight: 400;
+}
+
+/* ── Loading skeleton ── */
+.loadingState {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.skeleton {
+  height: 14px;
+  background: linear-gradient(90deg, var(--bg-raised) 25%, var(--border-light) 50%, var(--bg-raised) 75%);
+  background-size: 200% 100%;
+  border-radius: 4px;
+  width: 100%;
+  animation: shimmer 1.4s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.errorMsg, .emptyMsg {
+  padding: 24px;
+  font-size: 14px;
+  color: var(--text-muted);
+  text-align: center;
+  line-height: 1.5;
+}
+
+.errorMsg {
+  color: var(--red);
+}
